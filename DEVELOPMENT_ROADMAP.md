@@ -19,7 +19,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 - [x] **P1-07**: Create `assets/images/` and `screenshots/` directories
 - [x] **P1-08**: Add accessible skip-to-content link in `index.html`
 - [x] **P1-09**: Build top navigation header with CraftClash Tech brand logo
-- [ ] **P1-10**: Add Dark/Light theme toggle button in header
+- [x] **P1-10**: Add Dark/Light theme toggle button in header
 - [ ] **P1-11**: Implement theme persistence in `localStorage`
 - [ ] **P1-12**: Add central `EXAM_CONFIG` object (20 questions, 15 min, 70% pass)
 - [ ] **P1-13**: Build reusable button styles (`.btn`, `.btn-primary`, `.btn-secondary`)
