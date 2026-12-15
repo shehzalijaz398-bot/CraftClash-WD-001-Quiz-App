@@ -1,5 +1,13 @@
 "use strict";
 
+const EXAM_CONFIG = {
+  FIXED_QUESTION_COUNT: 20,
+  FIXED_DURATION_SECONDS: 15 * 60,
+  PASSING_PERCENTAGE: 70,
+  LOW_TIME_WARNING_SECONDS: 120,
+  CRITICAL_TIME_SECONDS: 30
+};
+
 const THEME_STORAGE_KEY = "cc-exam-theme";
 
 function applyTheme(theme) {
