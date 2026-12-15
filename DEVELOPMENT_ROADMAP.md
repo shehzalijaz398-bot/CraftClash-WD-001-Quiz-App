@@ -11,7 +11,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 
 ## Phase 1 — Project Foundation & Setup
 - [x] **P1-01**: Reset old implementation, configure GitHub remote, and create `DEVELOPMENT_ROADMAP.md` (Verified: `.gitignore` & roadmap present, remote configured)
-- [ ] **P1-02**: Create base `index.html` with semantic HTML5 document structure and meta tags
+- [x] **P1-02**: Create base `index.html` with semantic HTML5 document structure and meta tags
 - [ ] **P1-03**: Create `css/style.css` with CSS reset and base typography
 - [ ] **P1-04**: Define Dark Mode and Light Mode CSS custom properties
 - [ ] **P1-05**: Create `js/script.js` with strict mode and DOM ready initialization
