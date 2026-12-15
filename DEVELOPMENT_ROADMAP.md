@@ -23,7 +23,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 - [x] **P1-11**: Implement theme persistence in `localStorage`
 - [x] **P1-12**: Add central `EXAM_CONFIG` object (20 questions, 15 min, 70% pass)
 - [x] **P1-13**: Build reusable button styles (`.btn`, `.btn-primary`, `.btn-secondary`)
-- [ ] **P1-14**: Build reusable glass/surface card styles and container layout
+- [x] **P1-14**: Build reusable glass/surface card styles and container layout
 - [ ] **P1-15**: Verify Phase 1 HTML, CSS, and JS baseline
 
 ## Phase 2 — Candidate Entry & Dashboard
