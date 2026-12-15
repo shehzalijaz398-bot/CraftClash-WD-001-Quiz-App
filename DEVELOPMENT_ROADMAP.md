@@ -14,7 +14,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 - [x] **P1-02**: Create base `index.html` with semantic HTML5 document structure and meta tags
 - [x] **P1-03**: Create `css/style.css` with CSS reset and base typography
 - [x] **P1-04**: Define Dark Mode and Light Mode CSS custom properties
-- [ ] **P1-05**: Create `js/script.js` with strict mode and DOM ready initialization
+- [x] **P1-05**: Create `js/script.js` with strict mode and DOM ready initialization
 - [ ] **P1-06**: Create `js/questions.js` skeleton for the question bank
 - [ ] **P1-07**: Create `assets/images/` and `screenshots/` directories
 - [ ] **P1-08**: Add accessible skip-to-content link in `index.html`
