@@ -17,7 +17,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 - [x] **P1-05**: Create `js/script.js` with strict mode and DOM ready initialization
 - [x] **P1-06**: Create `js/questions.js` skeleton for the question bank
 - [x] **P1-07**: Create `assets/images/` and `screenshots/` directories
-- [ ] **P1-08**: Add accessible skip-to-content link in `index.html`
+- [x] **P1-08**: Add accessible skip-to-content link in `index.html`
 - [ ] **P1-09**: Build top navigation header with CraftClash Tech brand logo
 - [ ] **P1-10**: Add Dark/Light theme toggle button in header
 - [ ] **P1-11**: Implement theme persistence in `localStorage`
