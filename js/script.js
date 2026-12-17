@@ -10,6 +10,25 @@ const EXAM_CONFIG = {
 
 const THEME_STORAGE_KEY = "cc-exam-theme";
 
+let candidateName = "";
+
+function handleRegistration(event) {
+  event.preventDefault();
+  const nameInput = document.getElementById("candidate-name");
+  const nameError = document.getElementById("candidate-name-error");
+  if (!nameInput || !nameError) return;
+
+  const trimmedName = nameInput.value.trim();
+  if (trimmedName.length < 2) {
+    nameError.hidden = false;
+    nameInput.focus();
+    return;
+  }
+
+  nameError.hidden = true;
+  candidateName = trimmedName;
+}
+
 function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   const themeToggle = document.getElementById("theme-toggle");
@@ -35,6 +54,11 @@ function initApp() {
   const themeToggle = document.getElementById("theme-toggle");
   if (themeToggle) {
     themeToggle.addEventListener("click", toggleTheme);
+  }
+
+  const registrationForm = document.getElementById("registration-form");
+  if (registrationForm) {
+    registrationForm.addEventListener("submit", handleRegistration);
   }
 }
 
