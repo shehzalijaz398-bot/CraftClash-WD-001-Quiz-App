@@ -28,7 +28,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 
 ## Phase 2 — Candidate Entry & Dashboard
 - [x] **P2-01**: Build Candidate Welcome screen HTML
-- [ ] **P2-02**: Style Candidate Welcome screen and name input
+- [x] **P2-02**: Style Candidate Welcome screen and name input
 - [ ] **P2-03**: Implement Candidate Name validation (required, min 2 chars)
 - [ ] **P2-04**: Add initial splash loading transition
 - [ ] **P2-05**: Build Dashboard header with candidate greeting
