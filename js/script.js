@@ -49,8 +49,20 @@ function toggleTheme() {
   localStorage.setItem(THEME_STORAGE_KEY, next);
 }
 
+function initSplash() {
+  const splash = document.getElementById("splash-screen");
+  if (!splash) return;
+  setTimeout(() => {
+    splash.classList.add("fade-out");
+    setTimeout(() => {
+      splash.hidden = true;
+    }, 400);
+  }, 850);
+}
+
 function initApp() {
   initTheme();
+  initSplash();
   const themeToggle = document.getElementById("theme-toggle");
   if (themeToggle) {
     themeToggle.addEventListener("click", toggleTheme);
