@@ -27,7 +27,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 - [x] **P1-15**: Verify Phase 1 HTML, CSS, and JS baseline
 
 ## Phase 2 — Candidate Entry & Dashboard
-- [ ] **P2-01**: Build Candidate Welcome screen HTML
+- [x] **P2-01**: Build Candidate Welcome screen HTML
 - [ ] **P2-02**: Style Candidate Welcome screen and name input
 - [ ] **P2-03**: Implement Candidate Name validation (required, min 2 chars)
 - [ ] **P2-04**: Add initial splash loading transition
