@@ -12,6 +12,20 @@ const THEME_STORAGE_KEY = "cc-exam-theme";
 
 let candidateName = "";
 
+function showScreen(screenId) {
+  document.querySelectorAll(".screen").forEach((s) => {
+    s.hidden = s.id !== screenId;
+  });
+}
+
+function openDashboard() {
+  const dashName = document.getElementById("dash-candidate-name");
+  if (dashName) {
+    dashName.textContent = candidateName;
+  }
+  showScreen("dashboard-screen");
+}
+
 function handleRegistration(event) {
   event.preventDefault();
   const nameInput = document.getElementById("candidate-name");
@@ -27,6 +41,7 @@ function handleRegistration(event) {
 
   nameError.hidden = true;
   candidateName = trimmedName;
+  openDashboard();
 }
 
 function applyTheme(theme) {

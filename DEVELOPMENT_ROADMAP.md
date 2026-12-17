@@ -31,7 +31,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 - [x] **P2-02**: Style Candidate Welcome screen and name input
 - [x] **P2-03**: Implement Candidate Name validation (required, min 2 chars)
 - [x] **P2-04**: Add initial splash loading transition
-- [ ] **P2-05**: Build Dashboard header with candidate greeting
+- [x] **P2-05**: Build Dashboard header with candidate greeting
 - [ ] **P2-06**: Build Difficulty selection cards (Mixed, Easy, Normal, Hard)
 - [ ] **P2-07**: Style Difficulty selection cards and active states
 - [ ] **P2-08**: Implement Difficulty selection state logic
