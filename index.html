@@ -119,7 +119,33 @@
             <h2 id="dashboard-title" class="dashboard-greeting">Welcome, <span id="dash-candidate-name">Candidate</span></h2>
           </div>
         </div>
-        <div class="dashboard-grid" id="dashboard-grid"></div>
+        <div class="dashboard-grid" id="dashboard-grid">
+          <div class="glass-card dash-config-card">
+            <h3 class="section-heading">Configure Your Examination</h3>
+
+            <div class="config-block">
+              <span class="config-label">Difficulty Level</span>
+              <div class="difficulty-cards" role="radiogroup" aria-label="Difficulty level">
+                <button type="button" class="diff-card active" data-difficulty="Mixed" aria-checked="true" role="radio">
+                  <span class="diff-title">Mixed</span>
+                  <span class="diff-desc">Easy, Normal &amp; Hard</span>
+                </button>
+                <button type="button" class="diff-card" data-difficulty="Easy" aria-checked="false" role="radio">
+                  <span class="diff-title">Easy</span>
+                  <span class="diff-desc">Core fundamentals</span>
+                </button>
+                <button type="button" class="diff-card" data-difficulty="Normal" aria-checked="false" role="radio">
+                  <span class="diff-title">Normal</span>
+                  <span class="diff-desc">Intermediate concepts</span>
+                </button>
+                <button type="button" class="diff-card" data-difficulty="Hard" aria-checked="false" role="radio">
+                  <span class="diff-title">Hard</span>
+                  <span class="diff-desc">Advanced mastery</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
