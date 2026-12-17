@@ -33,7 +33,7 @@ Status Legend: `[ ]` Not Started | `[~]` In Progress | `[x]` Completed | `[!]` B
 - [x] **P2-04**: Add initial splash loading transition
 - [x] **P2-05**: Build Dashboard header with candidate greeting
 - [x] **P2-06**: Build Difficulty selection cards (Mixed, Easy, Normal, Hard)
-- [ ] **P2-07**: Style Difficulty selection cards and active states
+- [x] **P2-07**: Style Difficulty selection cards and active states
 - [ ] **P2-08**: Implement Difficulty selection state logic
 - [ ] **P2-09**: Build Technology cards grid container and Select All / Clear All controls
 - [ ] **P2-10**: Style Technology cards with hover and selected check states

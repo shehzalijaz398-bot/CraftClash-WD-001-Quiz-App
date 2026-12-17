@@ -417,3 +417,56 @@ body {
   gap: 20px;
   align-items: start;
 }
+
+.section-heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.config-block {
+  margin-bottom: 20px;
+}
+
+.difficulty-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.diff-card {
+  padding: 12px 10px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  color: var(--text-muted);
+  font-family: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  text-align: left;
+  transition: all var(--transition);
+}
+
+.diff-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.diff-card.active {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary);
+}
+
+.diff-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+.diff-desc {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
